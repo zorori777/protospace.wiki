@@ -21,3 +21,6 @@ group :test do
   gem "poltergeist"         *capybaraのためのドライバ*
 
 end
+
+[Factory Girlの使い方](http://qiita.com/muran001/items/436fd07eba1db18ed622)
+[Fakerの種類](http://www.rubydoc.info/github/stympy/faker/master/frames)
