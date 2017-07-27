@@ -27,3 +27,5 @@ end
 [Fakerの種類](http://www.rubydoc.info/github/stympy/faker/master/frames)
 
 [let と let!の違い](http://qiita.com/hirotakasasaki/items/fa3b131e27f5d0694c2c)
+
+[画像のformatテスト](http://qiita.com/kon_yu/items/f532b67fb78aaa3df0ee)
