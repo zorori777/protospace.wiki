@@ -29,3 +29,5 @@ end
 [let と let!の違い](http://qiita.com/hirotakasasaki/items/fa3b131e27f5d0694c2c)
 
 [画像のformatテスト](http://qiita.com/kon_yu/items/f532b67fb78aaa3df0ee)
+
+[controllerの書き方](http://qiita.com/geshi/items/a930461f36bae880657d)
