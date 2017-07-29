@@ -31,3 +31,5 @@ end
 [画像のformatテスト](http://qiita.com/kon_yu/items/f532b67fb78aaa3df0ee)
 
 [controllerの書き方](http://qiita.com/geshi/items/a930461f36bae880657d)
+
+[FactoryGirlメソッド集](http://tech.grooves.com/entry/2015/04/28/173025)
